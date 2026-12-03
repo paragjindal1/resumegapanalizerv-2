@@ -239,7 +239,7 @@ with st.sidebar:
 
     selected_model_name = st.selectbox(
         "Gemini Model",
-        options=["gemini-3.5-flash", "gemini-2.5-flash", "gemini-2.5-pro", "gemini-2.0-flash"],
+        options=["gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash", "gemini-2.5-pro", "gemini-2.0-flash"],
         index=0,
     )
     temperature = st.slider("Creativity (Temperature)", min_value=0.0, max_value=1.0, value=0.3, step=0.1)
