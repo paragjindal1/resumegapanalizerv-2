@@ -1,9 +1,6 @@
-streamlit
+streamlit>=1.40
 streamlit-pdf-viewer
-langchain
-langchain-community
 langchain-core
 langchain-google-genai
 pypdf
 tavily-python
-langchain_community
